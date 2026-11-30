@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Giorgi Tchintcharauli</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Software engineer in Brooklyn: computer vision for fight broadcasts, real-time trading systems, and an automated video studio. Interactive demos, checked numbers, resume.">
+<meta property="og:title" content="Giorgi Tchintcharauli, software engineer">
+<meta property="og:description" content="Computer vision, real-time trading systems and automation, checked against real data. Try the demos.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d1626'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='800' fill='%23f3f5f8' text-anchor='middle'%3EGT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="demos.css">
+<script>
+  // apply a saved theme before first paint (per-visitor convenience; the page works without it)
+  try { var t = localStorage.getItem("gt-theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="mark" href="#top" aria-label="Giorgi Tchintcharauli, back to top"><span class="mark-glyph" aria-hidden="true">GT</span><span class="mark-name">Giorgi Tchintcharauli</span></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#demos">Demos</a>
+      <a href="#method">How I work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" id="theme-toggle" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="eyebrow">Software engineer · Brooklyn, NY</p>
+        <h1>I build systems that run on their own, and I check them against real data.</h1>
+        <p class="lede">Computer vision that turns fight broadcasts into 3D, real-time trading systems that place live broker orders, and a studio that edits video by itself. I take each one from the data to the models, the backend, the interface and the server it runs on.</p>
+        <div class="cta">
+          <a class="btn" href="#reel">Watch 45 seconds</a>
+          <a class="btn is-quiet" href="assets/Giorgi_Tchintcharauli_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+          <a class="btn is-quiet" href="https://github.com/Gigisk" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn is-quiet" href="https://www.linkedin.com/in/giorgi-tchintcharauli-0933b2299/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="open"><span class="dot" aria-hidden="true"></span>Open to software engineering, ML / computer vision and trading-tech roles.</p>
+      </div>
+
+      <aside class="receipts" aria-labelledby="receipts-h">
+        <div class="receipts-head">
+          <h2 id="receipts-h">Receipts</h2>
+          <span>each figure comes from a check that ran</span>
+        </div>
+        <ol class="receipt-list">
+          <li><b>4.9 cm</b><span>Median 3D joint error on fight footage the models never saw, down from 6.2 cm.</span><code>unseen sequences · six fine-tuned models</code></li>
+          <li><b>90%</b><span>Fighter-rounds where measured control time lands within 20 s of official UFC stats.</span><code>208 fighter-rounds · r = 0.985</code></li>
+          <li><b>24/7</b><span>My futures trading platform has run on my own Ubuntu server since August 2026.</span><code>systemd · deploys never stop data collection</code></li>
+          <li><b>900 / 900</b><span>Simulated years where the execution app's plan engine matches the research simulator exactly.</span><code>same seeds · account by account</code></li>
+          <li><b>$0.00</b><span>Daily gap between the app's trade ledger and the broker's own records.</span><code>daily reconciliation · to the cent</code></li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <section class="reel" id="reel" aria-labelledby="reel-h">
+    <div class="wrap reel-in">
+      <div class="reel-copy">
+        <p class="eyebrow">In 45 seconds</p>
+        <h2 id="reel-h">The four systems, running</h2>
+        <p>Real screens from each project: the 3D fight reconstruction, TradeTrack's engine on demo data, today's live chart, and a short that Clipper made by itself.</p>
+      </div>
+      <video src="assets/reel.mp4" poster="assets/reel-poster.jpg" width="1600" height="900" controls preload="metadata" playsinline aria-label="45-second overview of Fighter Analyzer, TradeTrack, the trading platform and Clipper"></video>
+    </div>
+  </section>
+
+  <section class="section" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">Work</p>
+        <h2 id="work-h">Four systems, each running or under test</h2>
+        <p class="sec-lede">Source code is private (the trading work is company IP). Each project has a public page with screens and architecture.</p>
+      </header>
+
+      <article class="case" aria-labelledby="c1">
+        <div class="case-text">
+          <p class="case-meta">2026 · computer vision · about 170,000 lines of Python</p>
+          <h3 id="c1">Fighter Analyzer</h3>
+          <p>A 12-stage pipeline that turns a single-camera UFC broadcast into named, tracked fighters, 2D and 3D body pose, cage and camera geometry, floor positions and fight events, with one command. A full fight runs in about two hours on one RTX 4090.</p>
+          <ul>
+            <li>Fine-tuned six models (fighter and glove detectors, a mat segmenter, a cage-keypoint network, pose and 3D body models). Median 3D joint error went from 6.2 to 4.9 cm on unseen sequences; pose errors during ground contact fell from 21.0% to 9.7% in a blind test.</li>
+            <li>Keeps each fighter's identity through clinches and ground work with segmentation masks and a per-fight classifier: 99.1% in testing, 141 of 142 checks on the final review sheets.</li>
+            <li>Graded against official UFCStats on five locked exam fights: strike counts within 15% on 83.3% of rounds, control time within 20 seconds on 90% of 208 fighter-rounds.</li>
+            <li>Fighter models and a round simulator, held to a real bar: official statistics alone pick 61.7% of winners across 5,356 UFC bouts. Plus a 3D strike library of 80+ strikes and 30 combinations from motion capture, feeding a training app and an Unreal Engine 5 prototype.</li>
+          </ul>
+          <p class="stack">Python · PyTorch · ONNX Runtime / TensorRT · OpenCV · RF-DETR · SAM 3 · DINOv3 · RTMPose · MuJoCo · three.js · Unreal Engine 5</p>
+          <a class="more" href="https://github.com/Gigisk/fighter-analyzer" target="_blank" rel="noopener">3D renders, results and architecture <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="case-media">
+          <video src="assets/fighter-3d.mp4" poster="assets/fighter-3d-poster.jpg" width="600" height="338" autoplay muted loop playsinline preload="metadata" aria-label="Two fighters rebuilt as 3D bodies trading punches inside the cage, rendered from the pipeline's own output"></video>
+          <figcaption>Striking exchanges rebuilt in 3D from a single broadcast camera. Rendered by the project; no broadcast footage.</figcaption>
+        </figure>
+      </article>
+
+      <article class="case is-flip" aria-labelledby="c2">
+        <div class="case-text">
+          <p class="case-meta">Dec 2025 – now · full-stack SaaS · 31,000 lines of backend, 33,000 of React</p>
+          <h3 id="c2">TradeTrack</h3>
+          <p>A full-stack app that sends one trade signal to many funded futures accounts as real broker orders, applies each program's rules to every order, copies trades between accounts and keeps a journal reconciled with the broker.</p>
+          <ul>
+            <li>A rules engine for funded-account programs: end-of-day and intraday trailing drawdowns, daily loss limits, consistency rules, payout schedules, news blackouts and holiday early closes. The rules are data; one engine applies them all.</li>
+            <li>Two production broker APIs (Tradovate and ProjectX): OAuth sign-in links, per-login server discovery, token renewal, positions, orders and fills.</li>
+            <li>Fail-safe execution: a fresh position read before every order (no answer, no order), and a fill ledger reconciled with the broker to the cent. The plan engine matches the research simulator on 900 of 900 simulated years.</li>
+            <li>Trade copier, TradingView webhook bot, multi-user accounts, Telegram alerts, and Docker installs that update themselves. 371 automated tests.</li>
+          </ul>
+          <p class="stack">React 19 · Node.js · Express 5 · MongoDB · Socket.io · SignalR · OAuth 2.0 · Docker · Nginx</p>
+          <div class="more-row">
+            <a class="more" href="https://gigisk.github.io/tradetrack-landing/" target="_blank" rel="noopener">Product page <span aria-hidden="true">→</span></a>
+            <a class="more" href="#demo-router">Try the router <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure class="case-media log" aria-label="Example router log with made-up accounts">
+          <div class="log-head"><span>router log</span><span>made-up example</span></div>
+          <pre><span class="t">09:41:02.118</span> signal  BUY  NQ  ref 26712.25
+<span class="t">09:41:02.131</span> A1  read position … flat
+<span class="t">09:41:02.133</span> A2  <span class="skip">skip</span>  already in a position
+<span class="t">09:41:02.135</span> A3  <span class="skip">skip</span>  today's payout target reached
+<span class="t">09:41:02.140</span> B2  read position … <span class="skip">no answer</span>
+<span class="t">09:41:02.141</span> B2  <span class="skip">skip</span>  no position read, so no order
+<span class="t">09:41:02.144</span> C2  <span class="skip">skip</span>  switched off
+<span class="t">09:41:02.402</span> A1  <span class="ok">order</span>  6 MNQ  bracket  #4101
+<span class="t">09:41:02.419</span> B3  <span class="ok">order</span>  3 MNQ  cut to fit today's loss limit
+<span class="t">09:41:02.420</span> done  2 orders · 4 skipped, each with a reason</pre>
+        </figure>
+      </article>
+
+      <article class="case" aria-labelledby="c3">
+        <div class="case-text">
+          <p class="case-meta">2026 · live · real-time data and research · 100,000+ lines of Python and React</p>
+          <h3 id="c3">Order-flow trading platform</h3>
+          <p>Live CME futures data for NQ, ES, YM and gold, an engine that marks the prices where buyers or sellers defended, and a research pipeline that decides what goes live.</p>
+          <ul>
+            <li>A collector service writes every trade into 1-minute bars, large-trade and footprint tables: 66 GB so far, plus 15 years of 1-minute history. It runs apart from the API, so a deploy never costs a tick.</li>
+            <li>A key-level engine scores the order flow bar by bar, on a custom canvas chart with 20+ indicators. More than 3,000 live levels are logged with a full audit trail.</li>
+            <li>Signals reach the execution app within seconds, and the live module matches the research backtest trade for trade: 598 of 598.</li>
+            <li>Research with written hypotheses, permutation tests, multiple-testing correction, out-of-sample splits and a Monte Carlo simulator of 300+ account configurations.</li>
+          </ul>
+          <p class="stack">Python · FastAPI · pandas · NumPy · SciPy · SQLite · WebSocket · React · Canvas · Ubuntu · systemd</p>
+          <div class="more-row">
+            <a class="more" href="#demo-replay">Replay today's session <span aria-hidden="true">↓</span></a>
+            <a class="more" href="https://github.com/Gigisk/futures-trading-platform" target="_blank" rel="noopener">Architecture <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="case-media">
+          <img src="assets/platform-live.webp" width="1900" height="1000" loading="lazy" alt="The live platform on November 30, 2026: a one-minute NQ chart with key levels, fair value gaps and swing points, and the key-levels panel on the right">
+          <figcaption>The live platform, Nov 30, 2026 (NQ, 1 minute). ① 26,900 support printed at 07:09 ET; price swept 30 points under it, held, then rallied 338 points. ② 27,220 resistance printed at 13:20, a minute after the high; price fell 118 points. Two examples, not a hit rate; internal labels blurred.</figcaption>
+        </figure>
+      </article>
+
+      <article class="case is-flip" aria-labelledby="c4">
+        <div class="case-text">
+          <p class="case-meta">2026 · video automation and LLMs · about 26,000 lines of Python</p>
+          <h3 id="c4">Clipper</h3>
+          <p>A self-hosted studio that turns long videos into vertical shorts for three channels and makes original narrated Shorts.</p>
+          <ul>
+            <li>GPU speech-to-text, then LLM clip selection scored against each channel's brief, routed across four providers with fallback and schema-checked JSON.</li>
+            <li>One FFmpeg filter graph per clip: face-aware framing, word-timed captions, music levelled against the voice.</li>
+            <li>Editing rules measured, not guessed: 140+ reference videos analysed (cut detection, stem separation, loudness), and a montage builder that cuts on a sound's beat grid from a self-built library of 700 shots.</li>
+            <li>A review queue with a scoring rubric before anything posts, and a large automated test suite.</li>
+          </ul>
+          <p class="stack">Python · FastAPI · FFmpeg · faster-whisper · Demucs · OpenCV · LLM APIs · Playwright</p>
+          <a class="more" href="https://github.com/Gigisk/clipper" target="_blank" rel="noopener">Example videos and studio screens <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="case-media">
+          <div class="media-pair">
+            <video src="assets/clipper-story.mp4" poster="assets/clipper-story-poster.jpg" width="320" height="570" autoplay muted loop playsinline preload="metadata" aria-label="An original narrated history short made by Clipper: drawn scenes, camera moves and word-timed captions"></video>
+            <img src="assets/clipper-studio.webp" width="1600" height="1000" loading="lazy" alt="Clipper's story studio: topic ideas, a list of stories with their review status, and how a story is made">
+          </div>
+          <figcaption>A short Clipper made end to end, and the studio it came from.</figcaption>
+        </figure>
+      </article>
+
+      <aside class="also" aria-labelledby="also-h">
+        <p class="eyebrow" id="also-h">Open source and in progress</p>
+        <div class="also-row">
+          <h3><a href="https://github.com/Gigisk/snoopcheck" target="_blank" rel="noopener">snoopcheck</a> <span class="pill-os">open source</span></h3>
+          <p>A small Python library that answers "is my best backtest rule just luck?": a family-wise permutation test over the whole rule search, a split-half check, and a command line. NumPy only, with tests.</p>
+          <p class="stack">Python · NumPy · pytest · statistics</p>
+        </div>
+        <div class="also-row">
+          <h3>CS Stats</h3>
+          <p>A CS2 coaching app that runs on your own PC. It reads match demos into a player profile with skill metrics (crosshair placement, time to damage, utility, clutches), compares you with pros at the same spot on the map, and has CS2 film your highlights and deaths as in-game clips.</p>
+          <p class="stack">Python · FastAPI · pandas · demo parsing · FFmpeg · SQLite</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section is-band" id="demos" aria-labelledby="demos-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">Demos</p>
+        <h2 id="demos-h">A real session, and three engines to try</h2>
+        <p class="sec-lede">The replay uses real market data from my platform. The three below it rebuild logic from the real systems on made-up data, so the logic is real and the numbers are not anyone's trading results.</p>
+      </header>
+
+      <div class="demo" id="demo-replay">
+        <div class="demo-head">
+          <p class="demo-tag">From the live platform · real data</p>
+          <h3>Session replay: two levels, Nov 30, 2026</h3>
+          <p class="plain"><b>In plain English:</b> a key level is a price my software flags as one where the market is likely to stop and turn. Here are two it flagged today, and what price did after.</p>
+          <p>Press replay to watch the morning low, the rally and the afternoon turn play out minute by minute. Each level appears at the minute it was printed, never before.</p>
+        </div>
+        <div data-demo="replay" data-src="data/nq-2026-11-30.json"></div>
+      </div>
+
+      <div class="demo-tabs" id="more-demos">
+        <div class="tabbar" role="tablist" aria-label="More demos">
+          <button type="button" role="tab" id="tab-drawdown" aria-controls="demo-drawdown" aria-selected="true">Drawdown lab</button>
+          <button type="button" role="tab" id="tab-router" aria-controls="demo-router" aria-selected="false" tabindex="-1">Signal router</button>
+          <button type="button" role="tab" id="tab-noise" aria-controls="demo-noise" aria-selected="false" tabindex="-1">Noise or edge?</button>
+        </div>
+      <div class="demo is-tab" id="demo-drawdown" role="tabpanel" aria-labelledby="tab-drawdown">
+        <div class="demo-head">
+          <p class="demo-tag">From TradeTrack's rules engine</p>
+          <h3>Drawdown lab: one trade, two rules</h3>
+          <p class="plain"><b>In plain English:</b> funded trading accounts are closed if they lose too much from their best point. The same trade can close one kind of account and not another.</p>
+          <p>With an intraday trail, open profit lifts the floor while the trade is still running, so a winner that turns around can end the account. Raise the size on the first path, switch rules, and turn the daily loss limit on and off.</p>
+        </div>
+        <div data-demo="drawdown"></div>
+      </div>
+
+      <div class="demo is-tab" id="demo-router" role="tabpanel" aria-labelledby="tab-router" hidden>
+        <div class="demo-head">
+          <p class="demo-tag">From TradeTrack's router</p>
+          <h3>Signal router: one signal, nine accounts</h3>
+          <p class="plain"><b>In plain English:</b> one trade idea goes out to many accounts at once. The software decides which accounts take it and explains every no.</p>
+          <p>Each program takes the signal on a set number of accounts, in rotation. Before any order, the router checks the account's state and reads its position from the broker. Send a buy, then a sell.</p>
+        </div>
+        <div data-demo="router"></div>
+      </div>
+
+      <div class="demo is-tab" id="demo-noise" role="tabpanel" aria-labelledby="tab-noise" hidden>
+        <div class="demo-head">
+          <p class="demo-tag">From the research process</p>
+          <h3>Noise or edge? Mining rules on data with no edge</h3>
+          <p class="plain"><b>In plain English:</b> test enough random ideas and one will look like a winner by luck. This is how I catch that before it costs money, in trading research and in machine learning alike.</p>
+          <p>Every outcome here is a coin flip, yet the best of 44 rules still looks strong. A written rule first, then a shuffle test over the whole search, shows it is luck.</p>
+          <p>Run it on your own data: <a href="https://github.com/Gigisk/snoopcheck" target="_blank" rel="noopener">snoopcheck</a>, my open-source Python version with tests.</p>
+        </div>
+        <div data-demo="noise"></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="method" aria-labelledby="method-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">How I work</p>
+        <h2 id="method-h">The same habits in every project</h2>
+      </header>
+      <div class="habits">
+        <div class="habit"><h3>Decide what right means first</h3><p>The pass rule is written before the result exists. Fighter Analyzer is graded on five locked exam fights; trading ideas get a written hypothesis and pass rule. One cross-asset search tested 3,774 rules that way and none passed.</p></div>
+        <div class="habit"><h3>Check against numbers I don't control</h3><p>Fight statistics are graded against official UFCStats. Trade fills are reconciled with the broker's records to the cent. Clips are scored against each channel's written brief.</p></div>
+        <div class="habit"><h3>Test on data the system never saw</h3><p>Unseen sequences and held-out fights for the vision models, out-of-sample splits and forward-only scoring for trading research. A result that only holds on the data it was tuned on doesn't count.</p></div>
+        <div class="habit"><h3>Production has to match research</h3><p>598 of 598 live signals, 900 of 900 simulated years, 2,364 of 2,364 replayed engine events. A mismatch blocks the release until it is explained.</p></div>
+        <div class="habit"><h3>Fail safe, with an off switch</h3><p>No broker answer means no order. Every change ships with a rollback flag and a check on the running server, and deploys never stop data collection.</p></div>
+        <div class="habit"><h3>Direct AI agents like a team</h3><p>I build with Claude Code and Codex the way a lead runs a team: I set the architecture, the stage contracts and the acceptance tests, label the data, and accept or reject every result.</p></div>
+      </div>
+
+      <div class="timeline" aria-labelledby="tl-h">
+        <h3 id="tl-h">Timeline</h3>
+        <ol>
+          <li><time>2023</time><span>High school diploma; Computer Science coursework at Brooklyn College (2023–2025).</span></li>
+          <li><time>2025</time><span>First full-stack and C++ projects: a MERN store, a hotel manager, a C++ game.</span></li>
+          <li><time>Dec 2025</time><span>TradeTrack: trade journal, trade copier, TradingView webhook bot.</span></li>
+          <li><time>2026</time><span>Order-flow trading platform, Fighter Analyzer and Clipper.</span></li>
+          <li><time>Aug 2026</time><span>The trading stack moves to a self-managed Ubuntu server, running 24/7.</span></li>
+          <li><time>Oct 2026</time><span>Co-found Edge Capital Research LLC; plan engine matches the simulator 900 of 900.</span></li>
+          <li><time>Nov 2026</time><span>Automated real-money execution, with the fill ledger reconciled to the cent.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section is-band" id="resume" aria-labelledby="resume-h">
+    <div class="wrap">
+      <header class="sec-head resume-head">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h2 id="resume-h">Experience, skills and education</h2>
+        </div>
+        <a class="btn" href="assets/Giorgi_Tchintcharauli_Resume.pdf" target="_blank" rel="noopener">Open the PDF</a>
+      </header>
+
+      <div class="resume-grid">
+        <div class="res-block">
+          <h3>Experience</h3>
+          <div class="job">
+            <p class="job-title"><b>Edge Capital Research LLC</b> · Co-Founder</p>
+            <p class="job-meta">Oct 2026 – present · New Jersey · market data and financial research</p>
+            <ul>
+              <li>Co-founded a two-member research company; I build its trading platform, execution software and research tools.</li>
+              <li>Presented the system to a prospective client; built client onboarding (broker sign-in links, managed accounts) and weekly execution reports that compare live fills with the model.</li>
+              <li>Took the strategy live in November 2026: automated real-money execution on funded-account evaluations.</li>
+            </ul>
+          </div>
+          <h3>Education</h3>
+          <p class="edu"><b>Brooklyn College, City University of New York</b><br>Computer Science coursework · 2023–2025</p>
+          <p class="edu"><b>New Utrecht High School</b><br>High school diploma · June 2023</p>
+          <h3>Languages</h3>
+          <p class="edu">English and Russian (full professional) · Georgian (native) · French and German (elementary)</p>
+        </div>
+
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, JavaScript (ES6+), C++, SQL, HTML, CSS, Bash, PowerShell</dd></div>
+          <div><dt>Backend and APIs</dt><dd>Node.js, Express 5, FastAPI, REST, WebSocket, Socket.io, SignalR, OAuth 2.0, broker APIs (Tradovate, ProjectX), Telegram, YouTube Data API, LLM APIs</dd></div>
+          <div><dt>Frontend</dt><dd>React 19, Vite, Tailwind CSS, Chart.js, Recharts, Lightweight-Charts, Canvas, Jinja2</dd></div>
+          <div><dt>Data and quant</dt><dd>pandas, NumPy, SciPy, scikit-learn, Matplotlib, Parquet; Monte Carlo simulation, permutation and bootstrap tests, multiple-testing control, walk-forward and out-of-sample validation</dd></div>
+          <div><dt>ML and computer vision</dt><dd>PyTorch, ONNX Runtime, TensorRT, OpenCV, fine-tuning and evaluation, object detection (RF-DETR), pose estimation (RTMPose), segmentation and tracking (SAM 3, DINOv3), 3D human pose</dd></div>
+          <div><dt>3D and simulation</dt><dd>three.js (glTF, skinned animation), Unreal Engine 5 (Blueprints, Python), MuJoCo physics, motion-capture retargeting, inverse kinematics</dd></div>
+          <div><dt>Video and audio</dt><dd>FFmpeg filter graphs, libass captions, speech-to-text (faster-whisper), source separation (Demucs), EBU R128 loudness, beat detection</dd></div>
+          <div><dt>Data stores and DevOps</dt><dd>MongoDB / Mongoose, SQLite (10+ GB time series); Ubuntu server administration, systemd, Docker Compose, Nginx, Tailscale, Git</dd></div>
+          <div><dt>Testing and security</dt><dd>Node test runner, pytest, Playwright browser checks, parity checks of research against production; JWT, bcrypt, OAuth, encrypted credential storage</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-h">Let's talk</h2>
+        <p class="lede">The source code is private (the trading work is company IP of Edge Capital Research, where I am a co-founder). I'm happy to walk through any of it on a call.</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-row">
+          <span class="contact-k">Email</span>
+          <span class="contact-v" id="email">gigitchintcharauli15@gmail.com</span>
+          <button class="copy" type="button" id="copy-email">Copy</button>
+        </div>
+        <div class="contact-row"><span class="contact-k">LinkedIn</span><a class="contact-v" href="https://www.linkedin.com/in/giorgi-tchintcharauli-0933b2299/" target="_blank" rel="noopener">giorgi-tchintcharauli</a></div>
+        <div class="contact-row"><span class="contact-k">GitHub</span><a class="contact-v" href="https://github.com/Gigisk" target="_blank" rel="noopener">Gigisk</a></div>
+        <div class="contact-row"><span class="contact-k">Resume</span><a class="contact-v" href="assets/Giorgi_Tchintcharauli_Resume.pdf" target="_blank" rel="noopener">PDF, 2 pages</a></div>
+        <div class="contact-row"><span class="contact-k">Based in</span><span class="contact-v">Brooklyn, NY</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Demos run in your browser. The session replay uses real market data; the others use made-up data. Nothing on this page is a trading result or advice.</p>
+    <p>© 2026 Giorgi Tchintcharauli</p>
+  </div>
+</footer>
+
+<script src="demos.js"></script>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("theme-toggle");
+    function current() { var t = root.getAttribute("data-theme"); if (t) return t; return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
+    btn.addEventListener("click", function () {
+      var next = current() === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("gt-theme", next); } catch (e) {}
+    });
+    // demo tabs: one demo at a time; canvases redraw at their real size when shown
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('#more-demos [role="tab"]'));
+    function showTab(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) tab.focus();
+      window.dispatchEvent(new Event("resize"));
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { showTab(t, false); });
+      t.addEventListener("keydown", function (e) {
+        var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (d) { e.preventDefault(); showTab(tabs[(i + d + tabs.length) % tabs.length], true); }
+      });
+    });
+    var copy = document.getElementById("copy-email"), email = document.getElementById("email");
+    copy.addEventListener("click", function () {
+      var text = email.textContent.trim();
+      function selectIt() { var r = document.createRange(); r.selectNodeContents(email); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); copy.textContent = "Selected"; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { copy.textContent = "Copied"; setTimeout(function () { copy.textContent = "Copy"; }, 1600); }, selectIt);
+      } else selectIt();
+    });
+  })();
+</script>
+</body>
+</html>
